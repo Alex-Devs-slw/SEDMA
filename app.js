@@ -8,21 +8,24 @@ const products = [
         {
             id: "500ml",
             presentation: "500 ml",
-            price: 120
+            price: 120,
+            image: "cat_imgs/v-mol-500ml.jpg"
         },
         {
             id: "1.5L",
             presentation: "1.5 L",
-            price: 227
+            price: 227,
+            image: "cat_imgs/v-mol-1.5l.jpg"
         },
         {
             id: "5L",
             presentation: "5 L",
-            price: 532
+            price: 532,
+            image: "cat_imgs/v-mol-5l.jpg"
         }
     ],
     desc:"V-MOL es un limpiador automotriz ligeramente alcalino y no agresivo que es ideal para lavar autos, especialmente para eliminar suciedad difícil como barro y aceite.",
-    img:"cat_imgs/v_mol.avif"
+    img:"cat_imgs/v-mol-500ml.jpg"
 },
 {
     id:2,
@@ -667,6 +670,12 @@ $("#productGrid").addEventListener("change", e => {
     );
     $(`#price-${productId}`).textContent =
         money(selected.price);
+    // Actualizar la imagen del producto si la variante tiene una imagen específica
+    const productImage = e.target
+        .closest(".product-card")
+        .querySelector(".product-image img");
+
+    productImage.src = selected.image || product.img;
 });
 function saveCart(){localStorage.setItem("sedmaCart",JSON.stringify(cart));renderCart()}
 function cartProducts() {
@@ -690,6 +699,7 @@ function cartProducts() {
             variantId,
             presentation: variant.presentation,
             price: variant.price,
+            img: variant.image || product.img,
             qty,
             cartKey: key
         };
