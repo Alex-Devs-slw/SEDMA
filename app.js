@@ -942,12 +942,28 @@ const products = [
     desc:"Es un protector cerámico de alta gama que garantiza brillo y resistencia hasta por 6 meses gracias a la nanotecnología CARBOSILOXY. Su fórmula de cadenas largas de carbono ofrece una resistencia superior a las altas temperaturas generadas por los frenos, creando una película súper hidrofóbica que preserva la limpieza y estética de las ruedas.",
     img:"cat_imgs/sinergy-wheel.jpg"
 },
+{
+    id:55,
+    name:"SIO2 Pro Sellador Cerámico en Spray",
+    brand:"VONIXX",
+    category:"Cerámicos",
+    variants: [
+        {
+            id: "500ml",
+            presentation: "500ml",
+            price: 295,
+            image:"cat_imgs/sio2-pro.jpg"
+        },
+    ],
+    desc:"Si02-PRO es un sellador en spray avanzado, formulado con dióxido de silicio para brindar protección hasta por 4 meses, proporciona alto brillo y una fuerte hidro repelencia en minutos. Es ideal para el mantenimiento de vitrificados. Además, se puede utilizar para el mantenimiento de cerámicos VONIX en plásticos, faros y pinturas, prolongando su vida útil.",
+    img:"cat_imgs/sio2-pro.jpg"
+},
 
 {
     id:29,
     name:"",
     brand:"VONIXX",
-    category:"Brillo",
+    category:"Cerámicos",
     variants: [
         {
             id: "500ml",
