@@ -223,7 +223,76 @@
     gap:10px;
     margin-top:16px
 }
-.product-price{font-family:var(--display);font-size:17px;font-weight:800}.add-btn{border:1px solid var(--blue);background:transparent;color:var(--blue);font-size:10px;font-weight:800;padding:10px 12px;cursor:pointer}.add-btn:hover{background:var(--blue);color:#001018}.shop-footnote{font-size:10px;color:#73818a;margin-top:25px}.no-results{grid-column:1/-1;padding:50px;text-align:center;color:var(--muted);border:1px dashed #39464f}.process-section{background:#11171d;padding:85px 0}.process-inner{display:grid;grid-template-columns:.9fr 1.1fr;gap:10%;align-items:center}.muted{color:var(--muted);font-size:13px;line-height:1.8}.steps{border-top:1px solid var(--line)}.step{display:flex;gap:25px;padding:22px 0;border-bottom:1px solid var(--line)}.step>b{font:800 24px var(--display);color:var(--blue)}.step h3{font:700 15px var(--display);margin:2px 0 5px}.step p{font-size:12px;color:var(--muted);margin:0}.contact-section{padding:95px 0;background:linear-gradient(120deg,#007eaa,#00a9df);color:#001018}.contact-grid{display:grid;grid-template-columns:1fr .8fr;gap:12%;align-items:center}.contact-section .eyebrow{color:#00364a}.contact-section h2{font-size:clamp(38px,5vw,58px)}.contact-section h2 em{color:white}.contact-section>div>div:first-child>p:not(.eyebrow){max-width:390px;line-height:1.8;font-size:14px;color:#06384a}
+.product-price{font-family:var(--display);font-size:17px;font-weight:800}.add-btn{border:1px solid var(--blue);background:transparent;color:var(--blue);font-size:10px;font-weight:800;padding:10px 12px;cursor:pointer}.add-btn:hover{background:var(--blue);color:#001018}.shop-footnote{font-size:10px;color:#73818a;margin-top:25px}.no-results{grid-column:1/-1;padding:50px;text-align:center;color:var(--muted);border:1px dashed #39464f}
+.process-section{
+    background:
+        linear-gradient(rgba(0,0,0,.65), rgba(0,0,0,.65)),
+        url('assets/fondo_compra_2.jpg') center/cover no-repeat;
+
+    padding:85px 0;
+    box-shadow: 0 5px 20px rgba(0,0,0,.35);
+}
+.process-inner{
+    display:grid;
+    grid-template-columns:.9fr 1.1fr;
+    gap:10%;
+    align-items:center
+}
+.muted{
+    color:var(--muted);
+    font-size:13px;
+    line-height:1.8
+}
+.steps{
+    border-top:1px solid var(--line)
+}
+.step{
+    display:flex;
+    gap:25px;
+    padding:22px;
+    border-bottom:1px solid var(--line);
+    box-shadow: 0 4px 12px rgba(0,0,0,.15);
+}
+.step>b{
+    font:800 24px var(--display);
+    color:var(--blue)
+}
+.step h3{
+    font:700 15px var(--display);
+    margin:2px 0 5px;
+    text-shadow: 2px 2px 5px rgba(0,0,0,.6);
+}
+.step p{
+    font-size:12px;
+    color:var(--muted);
+    margin:0;
+    text-shadow: 2px 2px 5px rgba(0,0,0,.6);
+}
+.contact-section{
+    padding:95px 0;
+    background:linear-gradient(120deg,#007eaa,#00a9df);
+    color:#001018
+}
+.contact-grid{
+    display:grid;
+    grid-template-columns:1fr .8fr;
+    gap:12%;align-items:center
+}
+.contact-section .eyebrow{
+    color:#00364a
+}
+.contact-section h2{
+    font-size:clamp(38px,5vw,58px)
+}
+.contact-section h2 em{
+    color:white
+}
+.contact-section>div>div:first-child>p:not(.eyebrow){
+    max-width:390px;
+    line-height:1.8;
+    font-size:14px;
+    color:#06384a
+}
 .btn-light{
     background:#f3f7f8;
     color:#071116;
