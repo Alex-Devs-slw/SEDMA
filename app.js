@@ -980,6 +980,7 @@ let activeCategory="Todos",cart=JSON.parse(localStorage.getItem("sedmaCart")||"{
 const $=s=>document.querySelector(s), money=n=>n.toLocaleString("es-MX",{style:"currency",currency:"MXN"});
 
 function renderProducts(){
+    if (!$("#productGrid") || !$("#productSearch")) return;
     const q = $("#productSearch").value.trim().toLowerCase();
     const filtered = products.filter(p => {
         return (
@@ -1039,7 +1040,7 @@ function renderProducts(){
         `;
     }).join("");
 }
-$("#productGrid").addEventListener("change", e => {
+$("#productGrid")?.addEventListener("change", e => {
     if (!e.target.classList.contains("variant-select")) return;
     const productId = Number(
         e.target.id.replace("variant-", "")
@@ -1149,7 +1150,7 @@ function renderCart() {
 function toast(msg){const t=$("#toast");t.textContent=msg;t.classList.add("show");setTimeout(()=>t.classList.remove("show"),2300)}
 function openCart(){ $("#cartDrawer").classList.add("open");$("#drawerBackdrop").classList.add("show");document.body.style.overflow="hidden"}
 function closeCart(){ $("#cartDrawer").classList.remove("open");$("#drawerBackdrop").classList.remove("show");document.body.style.overflow=""}
-$("#productGrid").addEventListener("click", e => {
+$("#productGrid")?.addEventListener("click", e => {
     const button = e.target.closest("[data-add]");
     if (!button) return;
     const productId = Number(button.dataset.add);
@@ -1163,7 +1164,7 @@ $("#productGrid").addEventListener("click", e => {
     saveCart();
     toast("Producto agregado al carrito");
 });
-$("#cartItems").addEventListener("click", e => {
+$("#cartItems")?.addEventListener("click", e => {
     const quantityButton = e.target.closest("[data-qty]");
     const removeButton = e.target.closest("[data-remove]");
     if (quantityButton) {
